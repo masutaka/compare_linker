@@ -4,8 +4,8 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "monthly"
-      time: "19:00"
+      interval: "cron"
+      cronjob: "0 19 16 * *"
       timezone: "Asia/Tokyo"
     cooldown:
       default-days: 7
