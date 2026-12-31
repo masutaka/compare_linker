@@ -1,6 +1,5 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["github>masutaka/renovate-config"],
-  // Use a different day for each group of repositories to avoid getting all PRs on the same day
   "schedule": ["* * 16 * *"]
 }
